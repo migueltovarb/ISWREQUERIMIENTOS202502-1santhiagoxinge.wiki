@@ -2,4 +2,5 @@ Este proyecto fue desarrollado para la materia de ingeniería de requisitos de s
 
 Autor: Santiago Parra 
 Email: cristhian.parraera@campusucc.edu.co
+
 Cuenta de linkin 
