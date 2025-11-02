@@ -4,4 +4,14 @@ Autor: Santiago Parra
 
 Email: cristhian.parraera@campusucc.edu.co
 
+Ingeniería de Software 
+
+Ingeniería de Requisitos 
+
+Segundo Semestre 
+
+Universidad Cooperativa de Colombia 
+
+Campus - Pasto 
+
 Cuenta de linkin 
