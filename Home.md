@@ -56,7 +56,7 @@ El sistema ha sido diseñado teniendo en cuenta las respuestas brindadas por par
 
 - Navegación intuitiva que facilita las tareas más complejas.
 
-- Fácil Adaptabilidad (una vez que lo entienda y pueda manejar no hay vuelta atras)
+- Fácil Adaptabilidad (una vez que lo entienda y pueda manejar el sistema, no hay vuelta atrás)
 
 ### Objetivos 
 
