@@ -1,5 +1,8 @@
 # 5. Requisitos No funcionales 
 
+|Objetivo|Descripción|Tiempo de Cumplimiento|Mejora esperada al negocio|
+|OBJ-01|
+|OBJ-02|Optimizar la operación de control de acceso mediante digitalización de registros, automatización del ingreso y supervisión en tiempo real|1 año|Reducción del 70% del tiempo de registro manual y disminución de errores en libros físicos|
 ## 5.1 Objetivos de Negocio 
 
 ## 5.2 Restricciones de Negocio 
